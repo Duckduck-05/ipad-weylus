@@ -631,7 +631,7 @@ Non-interactive setup:
   ASSUME_YES=1 bash $0 setup
 
 Common overrides:
-  LAPTOP_OUTPUT=eDP-1 VIRTUAL_OUTPUT=VIRTUAL1 WEYLUS_PORT=1701 bash $0 start
+  LAPTOP_OUTPUT=eDP-1 VIRTUAL_OUTPUT=VIRTUAL1 WEYLUS_PORT=1701 bash $0 serve
 EOF
 }
 

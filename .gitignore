@@ -1,0 +1,9 @@
+.DS_Store
+*~
+*.swp
+*.swo
+
+# Local logs and generated Weylus client files.
+*.log
+ipad-weylus-lib.js
+ipad-weylus-index.html
