@@ -2,10 +2,22 @@
 
 Use an iPad as a second monitor for Ubuntu/Xorg through Weylus.
 
+[![Shell checks](https://github.com/Duckduck-05/ipad-weylus/actions/workflows/shellcheck.yml/badge.svg)](https://github.com/Duckduck-05/ipad-weylus/actions/workflows/shellcheck.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+Keywords: iPad second monitor Linux, Ubuntu iPad external display, Weylus iPad
+monitor, Linux tablet monitor, Xorg VirtualHeads, VIRTUAL1, iPad as monitor.
+
 `ipad-weylus.sh` is a single Bash script that creates an Xorg virtual display,
 starts Weylus, and prints the URL to open on the iPad. It is built for the
 practical case where you want an iPad sitting next to a Linux laptop as an
 extra screen, without buying a hardware display dongle.
+
+The script is plain text and intentionally small enough to audit before running:
+
+```bash
+less ipad-weylus.sh
+```
 
 The default layout puts the iPad on the **left** side of the laptop display.
 
@@ -284,6 +296,16 @@ Do not expose Weylus directly to the public internet. Weylus can receive input
 events from the browser, and this script configures `uinput` so touch/stylus
 input can be injected into the Linux desktop session.
 
+Before running any shell script from the internet, inspect it:
+
+```bash
+less ipad-weylus.sh
+```
+
+This repository also includes GitHub Actions shell checks so changes are syntax
+checked in public CI. CI does not prove a script is safe, but it makes the
+project easier to review and harder to accidentally break.
+
 Use one of these instead:
 
 - trusted home LAN
@@ -316,6 +338,19 @@ This project is intentionally small:
 
 The goal is a reliable, understandable setup path for Linux users who want an
 iPad as an extra monitor through Weylus.
+
+## Contributing
+
+Issues and pull requests are welcome, especially for:
+
+- other laptop output names such as `eDP-1`
+- other iPad resolutions
+- clearer troubleshooting notes
+- safer defaults
+- testing on more Ubuntu versions
+
+Please keep the project easy to audit. Prefer simple Bash and documented system
+commands over opaque installers.
 
 ## License
 
