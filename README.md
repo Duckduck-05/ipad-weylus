@@ -2,7 +2,7 @@
 
 Use an iPad as a second monitor for Ubuntu/Xorg through Weylus.
 
-[![Shell checks](https://github.com/Duckduck-05/ipad-weylus/actions/workflows/shellcheck.yml/badge.svg)](https://github.com/Duckduck-05/ipad-weylus/actions/workflows/shellcheck.yml)
+[![Shell checks](https://github.com/Duckduck-05/ipad-weylus/actions/workflows/shellcheck.yml/badge.svg?branch=main)](https://github.com/Duckduck-05/ipad-weylus/actions/workflows/shellcheck.yml?query=branch%3Amain)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 Keywords: iPad second monitor Linux, Ubuntu iPad external display, Weylus iPad
