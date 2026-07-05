@@ -380,6 +380,9 @@ disable_virtual() {
 }
 
 enable_virtual() {
+  local mode_args
+  read -r -a mode_args <<<"$MODE_ARGS"
+
   check_x11
 
   if ! virtual_output_exists; then
@@ -413,7 +416,7 @@ EOF
   fi
 
   say "Enabling ${VIRTUAL_OUTPUT} on the LEFT of ${LAPTOP_OUTPUT}..."
-  xrandr --newmode "$MODE_NAME" $MODE_ARGS 2>/dev/null || true
+  xrandr --newmode "$MODE_NAME" "${mode_args[@]}" 2>/dev/null || true
   xrandr --addmode "$VIRTUAL_OUTPUT" "$MODE_NAME" 2>/dev/null || true
   xrandr --output "$VIRTUAL_OUTPUT" --mode "$MODE_NAME" --left-of "$LAPTOP_OUTPUT"
 
